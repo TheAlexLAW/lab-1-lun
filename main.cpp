@@ -4,6 +4,11 @@
 using namespace std;
 // ===== Расчётные функции варианта =====
 
+// Площадь цилиндра
+double cylinderSurface(double r, double h) {
+	return 2.0 * 3.1415926 * r * (r + h);
+}
+
 // Объём цилиндра
 double cylinderVolume(double r, double h) {
 	return 3.1415926 * r * r * h;
@@ -15,6 +20,7 @@ int main() {
 	do {
 		cout << "\n--- Программа расчётов. Вариант 15 --\n";
 		cout << "1. Объём (см3)\n";
+		cout << "2. Площадь поверхности (см2)\n";
 		cout << "0. Выход\n";
 		cout << "Выберите пункт: ";
 		cin >> choice;
@@ -23,6 +29,11 @@ int main() {
 			cout << "Введите радиус и высоту r и h: ";
 			cin >> a >> b;
 			cout << "Объём = " << cylinderVolume(a, b) << "\n";
+			break;
+		case 2:
+			cout << "Введите радиус и высоту r и h: ";
+			cin >> a >> b;
+			cout << "Площадь поверхности = " << cylinderSurface(a, b) << "\n";
 			break;
 		case 0:
 			cout << "Работа завершена.\n";
