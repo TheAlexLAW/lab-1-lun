@@ -2,6 +2,7 @@
 // Выполнил: Лунев А.В., группа ПИ-63.
 #include <iostream>
 using namespace std;
+#include <stdlib.h>
 // ===== Расчётные функции варианта =====
 
 // Площадь цилиндра
@@ -24,14 +25,15 @@ int main() {
 		cout << "0. Выход\n";
 		cout << "Выберите пункт: ";
 		cin >> choice;
+		system("cls");
 		switch (choice) {
 		case 1: 
-			cout << "Введите радиус и высоту r и h: ";
+			cout << "Введите радиус и высоту r и h в сантиметрах: ";
 			cin >> a >> b;
 			cout << "Объём = " << cylinderVolume(a, b) << "\n";
 			break;
 		case 2:
-			cout << "Введите радиус и высоту r и h: ";
+			cout << "Введите радиус и высоту r и h в сантиметрах: ";
 			cin >> a >> b;
 			cout << "Площадь поверхности = " << cylinderSurface(a, b) << "\n";
 			break;
